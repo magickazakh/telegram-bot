@@ -31,18 +31,18 @@ if not TOKEN:
     logging.critical("❌ BOT_TOKEN is not set!")
     # Не прерываем выполнение сразу, чтобы логи успели записаться
 
-ADMIN_CHAT_ID = -1003356844624
-WEB_APP_URL = "https://magickazakh.github.io/coffeemoll/"
+ADMIN_CHAT_ID = -1005682810532
+WEB_APP_URL = "https://magickazakh.github.io/telegram-bot/"
 
-TOPIC_ID_ORDERS = 68
-TOPIC_ID_REVIEWS = 69
-TOPIC_ID_SUPPORT = 250
+TOPIC_ID_ORDERS = 2
+TOPIC_ID_REVIEWS = 4
+TOPIC_ID_SUPPORT = 6
 
 KASPI_NUMBER = "+7 747 240 20 02" 
 
 BARISTAS = {
-    "1": {"name": "Евгения", "phone": "+7 705 183 47 53 (Kaspi/Halyk)"}, # Исправлен слеш
-    "2": {"name": "Павел", "phone": "+7 771 904 44 55 (Kaspi/Halyk)"} # Исправлен слеш
+    "1": {"name": "Евгения", "phone": "+7 777 777 77 77 (Kaspi/Halyk)"}, # Исправлен слеш
+    "2": {"name": "Павел", "phone": "+7 777 111 11 11 (Kaspi/Halyk)"} # Исправлен слеш
 }
 
 logging.basicConfig(level=logging.INFO)
